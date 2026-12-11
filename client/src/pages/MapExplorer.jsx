@@ -123,7 +123,7 @@ function MapExplorer() {
 
   const pendingCount = reports.filter((r) => r.status === 'pending').length;
   const progressCount = reports.filter((r) => r.status === 'in-progress').length;
-  const resolvedCount = reports.filter((r) => r.status === 'resolved' || r.status === 'reopened').length;
+  const resolvedCount = reports.filter((r) => r.status === 'resolved').length;
 
   const getUpvoteState = (reportId) =>
     upvoteStates[reportId] || { count: 0, isUpvoted: false, loading: false };
